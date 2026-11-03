@@ -1,3 +1,5 @@
+**UPDATE:** A more advanced project with additional features for connecting to FortiGate VPNs is now available: **[Archway VPN](https://github.com/TeaDrinkingProgrammer/archway-vpn/)**.
+
 # fortigate-saml-vpn
 
 **A small experimental Linux CLI for connecting to FortiGate IPsec/IKEv2 VPNs using browser-based SAML authentication and strongSwan.**
