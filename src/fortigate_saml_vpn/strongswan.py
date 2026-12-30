@@ -155,7 +155,7 @@ def disconnect(connection_name: str) -> None:
 
 def get_status(connection_name: str = "fortigate") -> dict:
     result = subprocess.run(
-        ["sudo", "swanctl", "--list-sas"],
+        ["sudo", "-n", "swanctl", "--list-sas"],
         capture_output=True,
         text=True,
         check=False,
